@@ -20,7 +20,6 @@ android {
     }
 
     defaultConfig {
-        // 👇 Make sure this matches namespace
         applicationId = "com.example.taskly"
         minSdk = flutter.minSdkVersion
         targetSdk = flutter.targetSdkVersion
